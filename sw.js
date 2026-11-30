@@ -1,5 +1,5 @@
-/* Revision Notes: offline support. Version 657bf42744bd */
-const CACHE = 'ar1-657bf42744bd';
+/* Revision Notes: offline support. Version 0240ea3badc0 */
+const CACHE = 'ar1-0240ea3badc0';
 const PAGE = new URL('index.html', self.location).href;
 const CORE = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {

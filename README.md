@@ -1,6 +1,6 @@
 # Revision Notes
 
-Grade 10 Cambridge IGCSE revision notes (Physics, Chemistry, International Maths, Additional Maths, Economics, Global Perspectives, First Language English and Hindi), with past papers and flashcards, installable as an app:
+Grade 10 Cambridge IGCSE revision notes (Physics, Chemistry, International Maths, Additional Maths, Economics, Global Perspectives, First Language English and Hindi), with flashcards and every past paper from March 2022 to June 2026 sorted by subject and paper, installable as an app:
 
 **https://somaniaryaman11-lab.github.io/revision-notes/**
 
@@ -11,5 +11,7 @@ Grade 10 Cambridge IGCSE revision notes (Physics, Chemistry, International Maths
 Once installed it works offline and updates itself when it's online.
 
 `source.bundle` is the full source (notes, diagrams and build scripts) as a git bundle: `git clone source.bundle revision-notes-source`, then see its README.
+
+Past papers and mark schemes open from PapaCambridge's free archive; specimens open from Cambridge International.
 
 Independent revision notes. Not affiliated with or endorsed by Cambridge International or any school.
